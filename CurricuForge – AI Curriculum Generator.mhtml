@@ -1,0 +1,126 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/index3.html
+Subject: =?utf-8?Q?CurricuForge=20=E2=80=93=20AI=20Curriculum=20Generator?=
+Date: Fri, 6 Feb 2026 15:10:48 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--KAvwfb4m7Y0Qr4MPn9E2fn5hSXRnKH6Ycsj8QdWoHb----"
+
+
+------MultipartBoundary--KAvwfb4m7Y0Qr4MPn9E2fn5hSXRnKH6Ycsj8QdWoHb----
+Content-Type: text/html
+Content-ID: <frame-CE2F2EC9B26476739D9FCB5885FE7110@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/index3.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-18dd1306-6bbb-4975-a296-0291dd47bcff@mhtml.blink" />
+
+<title>CurricuForge =E2=80=93 AI Curriculum Generator</title>
+
+
+</head>
+
+<body>
+
+<div class=3D"container">
+<h1>=F0=9F=A4=96 CurricuForge =E2=80=93 AI Curriculum Generator</h1>
+
+<!-- CHATBOT -->
+<div class=3D"chatbot">
+    <div class=3D"chat-box" id=3D"chat"></div>
+    <button>Start Chatbot</button>
+</div>
+
+<!-- COURSES -->
+<div class=3D"courses">
+    <div class=3D"course-box">B.Tech CSE</div>
+    <div class=3D"course-box">B.Tech ECE</div>
+    <div class=3D"course-box">B.Tech EEE</div>
+    <div class=3D"course-box">B.Tech Mechanical</div> =20
+</div>
+
+<!-- SUBJECTS -->
+<div class=3D"subjects" id=3D"subjectsBox">
+    <h3>Select Subjects</h3>
+    <div class=3D"subject-list" id=3D"subjectList"></div>
+
+    <h3>Select Level</h3>
+    <select id=3D"level">
+        <option value=3D"">Select Level</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+    </select>
+
+    <h3>Course Duration (Weeks)</h3>
+    <input type=3D"number" id=3D"duration" min=3D"1" max=3D"16" placeholder=
+=3D"e.g. 8">
+
+    <br><br>
+    <button>Confirm &amp; Generate</button>
+</div>
+
+<!-- OUTPUT -->
+<div class=3D"output" id=3D"output"></div>
+
+</div>
+
+
+
+<!-- Code injected by live-server -->
+
+
+
+</body></html>
+------MultipartBoundary--KAvwfb4m7Y0Qr4MPn9E2fn5hSXRnKH6Ycsj8QdWoHb----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-18dd1306-6bbb-4975-a296-0291dd47bcff@mhtml.blink
+
+@charset "utf-8";
+
+body { font-family: Arial, sans-serif; background: rgb(244, 246, 248); marg=
+in: 0px; padding: 0px; }
+
+.container { max-width: 1000px; margin: 30px auto; padding: 20px; }
+
+h1 { text-align: center; color: rgb(31, 41, 55); }
+
+.chatbot { background: rgb(255, 255, 255); padding: 20px; border-radius: 10=
+px; box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 10px; }
+
+.chat-box { height: 220px; overflow-y: auto; border: 1px solid rgb(221, 221=
+, 221); padding: 10px; margin-bottom: 10px; }
+
+.bot { color: rgb(37, 99, 235); margin: 5px 0px; }
+
+.user { color: rgb(17, 17, 17); margin: 5px 0px; text-align: right; }
+
+input, select, button { padding: 10px; border-radius: 6px; border: 1px soli=
+d rgb(204, 204, 204); }
+
+button { background: rgb(37, 99, 235); color: white; cursor: pointer; }
+
+button:hover { background: rgb(29, 78, 216); }
+
+.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(20=
+0px, 1fr)); gap: 15px; margin-top: 30px; }
+
+.course-box { background: white; padding: 15px; border-radius: 8px; text-al=
+ign: center; box-shadow: rgba(0, 0, 0, 0.1) 0px 3px 6px; cursor: pointer; }
+
+.course-box:hover { transform: scale(1.05); }
+
+.subjects { margin-top: 30px; display: none; }
+
+.subject-list label { display: block; margin: 5px 0px; }
+
+.output { margin-top: 40px; }
+
+.card { background: rgb(255, 255, 255); padding: 15px; border-radius: 8px; =
+margin-bottom: 10px; box-shadow: rgba(0, 0, 0, 0.1) 0px 3px 6px; border-lef=
+t: 5px solid rgb(37, 99, 235); }
+------MultipartBoundary--KAvwfb4m7Y0Qr4MPn9E2fn5hSXRnKH6Ycsj8QdWoHb------
